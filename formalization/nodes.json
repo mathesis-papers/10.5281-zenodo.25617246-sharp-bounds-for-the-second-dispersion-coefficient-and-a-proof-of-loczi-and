@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:loczi-ketcheson-2026-periodic-dispersion-coefficient:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "a2bb2420d8bbe4f766598a2038ace2fb5753ac3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a2bb2420d8bbe4f766598a2038ace2fb5753ac3d/D5/S3/Analysis/LocziPeriodicDispersion.lean"
+      },
+      "lineage": "collected:loczi-ketcheson-2026-periodic-dispersion-coefficient:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "loczi-ketcheson-2026-periodic-dispersion-coefficient",
+      "scope": "in_scope",
+      "statement": "Let $L,\\rho$ be measurable $1$-periodic functions bounded above and\naway from zero by positive constants. Write bars for period means.\nLet $r_1,r_2$ be the coefficients of $z^4,z^6$ in $\\bar L\\bar\\rho\\,\\mu(z)$,\nwhere $\\mu(z)$ is the eigenvalue through zero of $-(L^{-1}u')'=\\mu\\rho u$\nwith multiplier $e^{iz}$ for $u$ and its flux. Suppose\n$0<d<1<M<\\infty$ and $d\\leq w\\leq M$ almost everywhere, where\n$w=\\bar L\\rho/(\\bar\\rho L)$ in the coordinate $x=\\bar L^{-1}\\int_0^y L$.\nThen\n\\begin{equation}\n r_2\\le H(d,M)r_1^2,\\quad\n H(d,M)=\\frac85-\\frac45(\\alpha^2+4\\alpha\\beta+\\beta^2),\\quad\n \\alpha=\\frac{1+d}{2(1-d)},\\quad \\beta=\\frac{M+1}{2(M-1)}.\n\\end{equation}\nEquality holds exactly for $w=1$ almost everywhere or, up to translation and null sets,\nfor repetitions of a cell consisting of one interval at $d$ and one\nat $M$ in the length ratio $(M-1):(1-d)$ in $x$.\nThe multiplier is optimal even for continuous coefficients.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for the second dispersion coefficient and a proof of Lóczi and Ketcheson's conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "loczi-ketcheson-2026-periodic-dispersion-coefficient"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:loczi-ketcheson-2026-periodic-dispersion-coefficient:3:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "a2bb2420d8bbe4f766598a2038ace2fb5753ac3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a2bb2420d8bbe4f766598a2038ace2fb5753ac3d/D5/S3/Analysis/LocziPeriodicDispersion.lean"
+      },
+      "lineage": "collected:loczi-ketcheson-2026-periodic-dispersion-coefficient:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "loczi-ketcheson-2026-periodic-dispersion-coefficient",
+      "scope": "in_scope",
+      "statement": "Let $V$ be a real $1$-periodic $C^1$ function whose derivative $P$\nis Lipschitz and satisfies $-1/\\beta\\le P'\\le1/\\alpha$ almost\neverywhere, where $\\alpha,\\beta\\ge 1/2$. Put\n$A=\\int_0^1 P^2$, $c=(\\alpha^2+4\\alpha\\beta+\\beta^2)/5$ and\n$K=c+3/80$. Then\n\\begin{equation}\n \\int_0^1\\left(V^2+\\frac{P^4}{48}\\right)\\,ds\\ \\ge\\ K A^2 .\n\\end{equation}\nFor $A>0$, equality holds exactly when $V$ has mean zero and $P$\nconsists of identical triangular waves rising from $-Q$ to $Q$ with\nslope $1/\\alpha$ and falling back with slope $-1/\\beta$, where\n$Q=\\sqrt{3A}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for the second dispersion coefficient and a proof of Lóczi and Ketcheson's conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "loczi-ketcheson-2026-periodic-dispersion-coefficient"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:loczi-ketcheson-2026-periodic-dispersion-coefficient:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "a2bb2420d8bbe4f766598a2038ace2fb5753ac3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a2bb2420d8bbe4f766598a2038ace2fb5753ac3d/D5/S3/Analysis/LocziPeriodicDispersion.lean"
+      },
+      "lineage": "collected:loczi-ketcheson-2026-periodic-dispersion-coefficient:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "loczi-ketcheson-2026-periodic-dispersion-coefficient",
+      "scope": "in_scope",
+      "statement": "Let $L,\\rho$ be measurable positive $1$-periodic compliance and density\nwith both functions and their reciprocals bounded. Write $r_1,r_2$\nfor the $z^4,z^6$ coefficients of $\\bar L\\bar\\rho\\,\\mu(z)$ with bars\ndenoting period means and $\\mu(z)$ the eigenvalue through zero of\n$-(L^{-1}u')'=\\mu\\rho u$ with multiplier $e^{iz}$ for $u$ and its flux.\nFor impedance $Z=\\sqrt{\\rho/L}$ let\n$\\chi=\\operatorname{ess\\,sup} Z/\\operatorname{ess\\,inf} Z>1$.\nThen $r_1<0$ and\n\\begin{equation}\n \\frac{r_2}{r_1^2}\\le\\frac25-\\frac{24\\chi}{5(\\chi-1)^2}.\n\\end{equation}\nEquality is attained by two homogeneous layers of impedance ratio\n$\\chi$ with equal travel times, where travel time on a layer $I$ is\n$\\int_I\\sqrt{L\\rho}\\,dy$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for the second dispersion coefficient and a proof of Lóczi and Ketcheson's conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "loczi-ketcheson-2026-periodic-dispersion-coefficient"
+    }
+  ]
+}

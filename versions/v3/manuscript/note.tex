@@ -1,0 +1,490 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp bounds for the second dispersion coefficient and a proof of Lóczi and Ketcheson's conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Periodic acoustic media; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sharp bounds for the second dispersion coefficient and a proof of Lóczi and Ketcheson's conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{24 December 2026}
+
+\begin{document}
+\maketitle
+
+
+\begin{abstract}
+We prove Lóczi and Ketcheson's Conjecture~11.14 (arXiv:2612.25594v1,
+\S11.4, p.~41) for positive periodic media with bounded coefficients
+and reciprocals by comparing monotone arcs of a potential with pairs of
+parabolas. The second acoustic dispersion coefficient is at most two
+fifths of the square of the first, with equality exactly when the impedance
+is constant almost everywhere. We find the sharp multiplier when the
+normalized string density lies almost everywhere between prescribed bounds
+$d$ and $M$ with $0<d<1<M<\infty$. At each impedance contrast greater
+than one, two layers of equal travel time maximize the ratio of the
+second coefficient to the square of the first.
+\end{abstract}
+
+\section{The sharp bound}
+
+Lóczi and Ketcheson state Conjecture~11.14 in \cite[p.~41]{LK}.
+\begin{quote}
+``For all positive, $1$-periodic $L$ and $\rho$, we have
+$r_2\leq\frac25\,r_1^2$.''
+\end{quote}
+The bound controls the quadratic term in the relative slowness.
+Lóczi and Ketcheson established it for two layers, for continuous media
+with $r_1\leq-1/48$ and under either of two moderate-contrast conditions
+\cite[Propositions~13.3--13.4 and Remark~13.5, pp.~49--51]{LK}.
+We prove it in the remaining weakly dispersive regime and determine
+the sharp bound at fixed impedance contrast.
+
+Let $L$ be compliance and $\rho$ mass density. We assume both are
+measurable, $1$-periodic and bounded above and away from zero, as
+allowed after Theorem~11.9 of \cite[p.~37]{LK}. This includes the
+layered media of \cite[Remark~2.3, p.~5]{LK}. A bar denotes the mean
+over one period. Write $\mu(z)$ for the eigenvalue through zero of
+\[
+ -(L^{-1}u')'=\mu\rho u,\qquad
+ (u,L^{-1}u')(1)=e^{iz}(u,L^{-1}u')(0),
+\]
+where $u$ and its flux are absolutely continuous. Eliminating the first
+component in \cite[(64), p.~37]{LK} gives this equation with
+$\mu=(\varepsilon\omega)^2$ and $z=\varepsilon\xi$ for period scale
+$\varepsilon$, frequency $\omega$ and wavenumber $\xi$. Thus by
+Theorem~11.9 the dispersion ratio $R$ satisfies
+\[
+ \bar L\bar\rho\,\mu(z)=z^2R(z^2),\qquad R(s)=1+r_1s+r_2s^2+O(s^3).
+\]
+We use the string coordinate and density of \cite[Remark~13.5, p.~51]{LK},
+\[
+ x=\bar L^{-1}\int_0^y L(\eta)\,d\eta,\qquad
+ w(x)=\frac{\bar L\,\rho(y)}{\bar\rho\, L(y)} .
+\]
+The tests in \cite[Remark~13.5, p.~51]{LK} are
+$\int_0^1(w-1)^2\,dx\leq5$ or $\int_0^1\frac{(w-1)^2}{w}\,dx\leq5$.
+Indeed, exchanging $L$ and $\rho$ replaces $w$ by $1/w$ and $dx$
+by $w\,dx$ without changing $R$ \cite[Remark~1.2, p.~4]{LK}.
+
+\begin{theorem}\label{main}
+Let $L,\rho$ be measurable $1$-periodic functions bounded above and
+away from zero by positive constants. Write bars for period means.
+Let $r_1,r_2$ be the coefficients of $z^4,z^6$ in $\bar L\bar\rho\,\mu(z)$,
+where $\mu(z)$ is the eigenvalue through zero of $-(L^{-1}u')'=\mu\rho u$
+with multiplier $e^{iz}$ for $u$ and its flux. Suppose
+$0<d<1<M<\infty$ and $d\leq w\leq M$ almost everywhere, where
+$w=\bar L\rho/(\bar\rho L)$ in the coordinate $x=\bar L^{-1}\int_0^y L$.
+Then
+\begin{equation}\label{bound}
+ r_2\le H(d,M)r_1^2,\quad
+ H(d,M)=\frac85-\frac45(\alpha^2+4\alpha\beta+\beta^2),\quad
+ \alpha=\frac{1+d}{2(1-d)},\quad \beta=\frac{M+1}{2(M-1)}.
+\end{equation}
+Equality holds exactly for $w=1$ almost everywhere or, up to translation and null sets,
+for repetitions of a cell consisting of one interval at $d$ and one
+at $M$ in the length ratio $(M-1):(1-d)$ in $x$.
+The multiplier is optimal even for continuous coefficients.
+\end{theorem}
+
+Since $\alpha,\beta>1/2$, the multiplier is strictly below $2/5$.
+It tends to $2/5$ as $d\downarrow0$ and $M\uparrow\infty$.
+By Lóczi and Ketcheson's Lemma~3.4 \cite[p.~11]{LK}, $r_1=0$ exactly
+when the impedance $\sqrt{\rho/L}$ is constant almost everywhere.
+Thus the conjectured inequality is strict for every other medium.
+
+
+\section{From the cell problem to the potential}
+
+We derive the identities stated in \cite[Remark~13.5, p.~51]{LK}.
+The map $y\mapsto x$ is bi-Lipschitz, sends a period to a period and
+gives $\int_0^1w=1$ by substitution. The flux becomes $u_x/\bar L$,
+so the transformed equation is $-u_{xx}=\lambda w u$ with
+$\lambda=\bar L\bar\rho\,\mu$. The multiplier is unchanged.
+Unmarked integrals in the string coordinate are over $0\leq x\leq1$.
+
+Let $v$ be the periodic solution of $-v''=w-1$ with $\int v=0$.
+Integrate $1-w$ from zero and subtract the mean of the primitive
+to obtain $p$. Repeat with $p$ to obtain $v$. Each integrand has
+mean zero, so both primitives are periodic, $v'=p$ everywhere and
+$p$ is absolutely continuous. Uniqueness follows since a periodic
+affine function of mean zero vanishes. Put
+\[
+ A=\int p^2=\int wv,\qquad B=\int v^2,\qquad C=\int wv^2,
+\]
+where the second expression for $A$ follows by integration by parts.
+
+To justify the expansion, put $t=iz$ and $u=e^{tx}F$ with $F$ periodic
+and $\int F=1$. Then
+\begin{equation}\label{cell}
+ -F''-2tF'-t^2F=\lambda wF.
+\end{equation}
+At $(t,F,\lambda)=(0,1,0)$ the linearization in the last two variables
+of the left side minus the right side is $(h,k)\mapsto-h''-kw$.
+It maps mean-zero periodic $W^{2,\infty}$ functions paired with scalars
+isomorphically onto $L^\infty(0,1)$. Indeed, for a given right side $f$, take
+$k=-\int f$ and integrate $-f-kw$ twice as above. The two integrations
+and mean subtractions give a bounded inverse. The analytic implicit
+function theorem gives a convergent expansion near zero.
+For real $z$, integration against the complex conjugate of $u$ gives
+$\lambda\int w|u|^2=\int |u'|^2$. Thus $\lambda$ is real, and conjugation
+sends $z$ to $-z$. Uniqueness makes $\lambda$ even. Averaging \eqref{cell}
+gives $-t^2=\lambda\int wF$, so its leading term is $-t^2$.
+
+Write $F=1+\sum_{j\geq1}f_jt^j$, with $\int f_j=0$, and
+$\lambda=-t^2+r_1t^4-r_2t^6+O(t^8)$. The first three orders of
+\eqref{cell} give $f_1''=0$, $-f_2''=1-w$ and $-f_3''=2f_2'$,
+hence $f_1=0$, $f_2=-v$ and $f_3'=2v$. At order four,
+\[
+ -f_4''=3v+wv+r_1w,\qquad r_1=-A
+\]
+by averaging. The coefficient of $t^6$ in $-t^2=\lambda\int wF$
+gives $r_2=A^2-\int wf_4$. Twice integrating by parts yields
+$\int wf_4=\int v(-f_4'')=3B+C-A^2$. Thus
+\begin{equation}\label{coeff}
+ r_1=-A,\qquad r_2=2A^2-3B-C.
+\end{equation}
+
+
+\subsection*{A symmetric coordinate}
+
+Set $s=(x+\int_0^x w)/2$, another bi-Lipschitz change preserving
+the period. Write $P(s)=p(x)$ and use a dot for differentiation in $s$.
+Then
+\[
+ \dot P=\frac{2(1-w)}{1+w},\qquad
+ dx=(1+\dot P/2)\,ds,\qquad w\,dx=(1-\dot P/2)\,ds.
+\]
+In particular $-1/\beta\leq\dot P\leq1/\alpha$ almost everywhere.
+Write $\langle f\rangle=\int_0^1 f(s)\,ds$. Periodicity gives
+$\langle P^j\dot P\rangle=0$ for integers $j\geq0$.
+Consequently $\langle P\rangle=0$ and $\langle P^2\rangle=A$.
+Let $V$ be the mean-zero periodic primitive of $P$. Then
+\[
+ v(x)=V(s)+\frac{P(s)^2+A}{4}.
+\]
+Indeed differentiation in $s$ gives $P(1+\dot P/2)$, and the constant
+follows from $\int v\,dx=0$ and $\langle V\dot P\rangle=-A$.
+Put $D=\langle P^4\rangle$ and $J=\langle VP^2\rangle$.
+The terms involving $J$ cancel in the expansion
+\begin{align*}
+ 3B+C
+ &=\left\langle(4+\dot P)\left(V+\frac{P^2+A}{4}\right)^2\right\rangle\\
+ &=4\langle V^2\rangle+2J+\frac{D+3A^2}{4}
+       -2J-\frac D6-\frac{A^2}{2}.
+\end{align*}
+Here $\langle \dot P V^2\rangle=-2J$ and
+$\langle \dot P P^2 V\rangle=-D/3$ by parts. Hence
+\begin{equation}\label{sym}
+ r_2=\frac74 A^2-4\left\langle V^2+\frac{P^4}{48}\right\rangle .
+\end{equation}
+
+\section{Comparison on a monotone arc}
+
+Asymmetric comparison splines occur in Kofanov and Sydorovych's
+derivative comparison \cite[Theorem~1, p.~34]{KS} and Kofanov's
+local norm bound \cite[Theorem~1, (2.1), p.~91]{K}.
+Here the fourth power of the slope in \eqref{sym} must be kept
+together with the squared potential. We prove the needed inequality
+directly.
+
+\begin{lemma}\label{arc}
+Let $V$ be a real $1$-periodic $C^1$ function whose derivative $P$
+is Lipschitz and satisfies $-1/\beta\le P'\le1/\alpha$ almost
+everywhere, where $\alpha,\beta\ge 1/2$. Put
+$A=\int_0^1 P^2$, $c=(\alpha^2+4\alpha\beta+\beta^2)/5$ and
+$K=c+3/80$. Then
+\begin{equation}\label{mixed}
+ \int_0^1\left(V^2+\frac{P^4}{48}\right)\,ds\ \ge\ K A^2 .
+\end{equation}
+For $A>0$, equality holds exactly when $V$ has mean zero and $P$
+consists of identical triangular waves rising from $-Q$ to $Q$ with
+slope $1/\alpha$ and falling back with slope $-1/\beta$, where
+$Q=\sqrt{3A}$.
+\end{lemma}
+
+\begin{proof}
+If $A=0$, equality holds exactly for $V=0$. For $A>0$ consider
+\[
+ F(y,p)=y^2+p^4/48-2KA p^2+KA^2 .
+\]
+The integral of $F(V,P)$ is the difference in \eqref{mixed}.
+Cut the period at a zero of $P$, which exists by Rolle's theorem.
+On the zero set $F(V,0)>0$. Reflect a decreasing arc in the
+independent variable so that each component of $\{P\ne0\}$ can be
+treated as increasing. Reflection preserves the curvature bounds.
+
+On such an arc let $m,n$ be the initial and final values of $V$.
+At height $y\in(m,n)$ write $p(y)>0$ for the slope. Integrating
+$(P^2)'=2PP'$ from the two zero-slope endpoints gives
+\[
+ p(y)\le q(y)=\min\left\{\sqrt{2(y-m)/\alpha},
+                   \sqrt{2(n-y)/\beta}\right\}.
+\]
+The maximum $Q$ of $q$ satisfies $(\alpha+\beta)Q^2=2(n-m)$.
+The arc integral is $\int_m^n F(y,p(y))\,dy/p(y)$ by substitution
+on compact interior intervals and passage to the endpoints.
+It converges absolutely since the original integrand is bounded
+and the arc has finite length.
+
+For the comparison arc of speed $q$, the time element $dy/q$ is
+$\alpha\,dt$ on the rising branch of the speed and $-\beta\,dt$
+on the falling branch, with $t=q(y)$. Its duration is
+$(\alpha+\beta)Q$. Thus its average, denoted by $E$, is
+\[
+ E f=\frac{\int_0^Q\{\alpha f(m+\alpha t^2/2,t)
+                  +\beta f(n-\beta t^2/2,t)\}\,dt}{(\alpha+\beta)Q}.
+\]
+Put $a=Q^2/3$. Then $E t^2=a$, $E t^4=9a^2/5$ and
+\[
+ E y^2-(E y)^2
+ =\frac{\alpha^3+\beta^3}{5(\alpha+\beta)}a^2+\alpha\beta a^2
+ =ca^2.
+\]
+Indeed the two branch variances are $\alpha^2 a^2/5,\beta^2 a^2/5$
+and their means differ by $(\alpha+\beta)a$.
+Consequently $E F=(E y)^2+K(a-A)^2$.
+
+If $Q^2\le8A$, then for $0<p\le q$ we have
+\[
+ F(y,p)-\frac pq F(y,q)
+ =\left(1-\frac pq\right)
+ \left[y^2+KA^2+pq\left(2KA-\frac{p^2+pq+q^2}{48}\right)\right]\ge0.
+\]
+In fact $c\ge3/10$ and $(p^2+pq+q^2)/48\le A/2<2KA$.
+After division by $p$ and integration, the comparison average
+therefore proves nonnegativity. Equality requires $p=q$ throughout
+by continuity, $a=A$ and $E y=0$.
+
+If $Q^2>8A$, first discard $p^4/48$ in $F$. For the resulting
+function the same comparison holds without any restriction on $q$,
+since the negative term in the inner parentheses disappears.
+The comparison average is now at least $ca^2-2KAa+KA^2>0$,
+because $a>8A/3$ and $2K/c\le9/4$.
+
+Summing over the countably many arcs is legitimate by absolute
+integrability. In equality the zero set has measure zero and all arcs
+have the same positive length $(\alpha+\beta)\sqrt{3A}$, so there
+are finitely many and no intervening intervals. Each has zero mean.
+On each increasing arc $p=q$ gives slopes $P'=1/\alpha,-1/\beta$
+successively, by differentiating the two formulas for $q^2$.
+Reflection gives the reversed order on decreasing arcs. The arcs
+alternate since each runs between a negative and a positive endpoint.
+They form exactly the stated waves. Conversely such waves have
+identical height profiles up to reflection on their half periods.
+The zero mean of $V$ gives $E y=0$ on each, and $a=A$ gives equality.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+By \eqref{sym} and Lemma~\ref{arc}, $r_2\le(7/4-4K)A^2$,
+which is \eqref{bound} since $r_1=-A$. This recovers the equality criterion of
+Lóczi and Ketcheson \cite[Lemma~3.4, p.~11]{LK}. Indeed, $A=0$ forces $p=0$, hence
+$w=1$ almost everywhere by the primitive law. Conversely $w=1$
+almost everywhere gives $v=0$, so $r_1=r_2=0$.
+
+For $A>0$ the two slopes of the triangular wave correspond exactly
+to $w=d,M$. Their intervals have lengths $2\alpha Q,2\beta Q$ in
+$s$ and hence $2Q/(1-d),2Q/(M-1)$ in $x$. Conversely an alternating
+profile of these proportions gives the two slopes for equal successive
+rises and falls. The zero mean of $P$ centers its extrema at $\pm Q$,
+and its mean square is $Q^2/3$. This proves both directions.
+
+Take $L=1$ and $\rho=w$ with one such pair of intervals per period.
+Periodic convolution with nonnegative smooth approximate identities
+preserves the bounds and the mean. The resulting densities converge
+in $L^1$, so the two centered primitives converge uniformly by their
+integral formulas. Thus $A,B,C$ converge, and the limiting $A$ is
+positive. By \eqref{coeff} the continuous profiles approach the same
+ratio $r_2/r_1^2$.
+\end{proof}
+
+\section{Two-layer extremality and consequences}
+
+\paragraph{Fixed impedance contrast.}
+Lóczi and Ketcheson discuss two-layer extremality at arbitrary
+orders \cite[\S6, p.~20]{LK}. In the two-layer formula
+\cite[(79) and discussion, pp.~49--50]{LK}, equal travel times
+maximize $r_2/r_1^2$ at fixed contrast. We show that this value
+bounds all profiles.
+
+\begin{corollary}\label{contrast}
+Let $L,\rho$ be measurable positive $1$-periodic compliance and density
+with both functions and their reciprocals bounded. Write $r_1,r_2$
+for the $z^4,z^6$ coefficients of $\bar L\bar\rho\,\mu(z)$ with bars
+denoting period means and $\mu(z)$ the eigenvalue through zero of
+$-(L^{-1}u')'=\mu\rho u$ with multiplier $e^{iz}$ for $u$ and its flux.
+For impedance $Z=\sqrt{\rho/L}$ let
+$\chi=\operatorname{ess\,sup} Z/\operatorname{ess\,inf} Z>1$.
+Then $r_1<0$ and
+\begin{equation}\label{contrastbound}
+ \frac{r_2}{r_1^2}\le\frac25-\frac{24\chi}{5(\chi-1)^2}.
+\end{equation}
+Equality is attained by two homogeneous layers of impedance ratio
+$\chi$ with equal travel times, where travel time on a layer $I$ is
+$\int_I\sqrt{L\rho}\,dy$.
+\end{corollary}
+
+\begin{proof}
+Choose $d,M$ to be the essential extremes of $w$. They straddle one
+strictly by the mean and nonconstancy, and $M=\chi^2 d$.
+With $b=(\chi+1)/(2(\chi-1))$ one has
+\[
+ \alpha\beta-b^2=
+ \frac{(\chi^2+1)(\chi d-1)^2}{2(\chi-1)^2(1-d)(M-1)}\ge0 .
+\]
+Thus $\alpha^2+4\alpha\beta+\beta^2\ge6b^2$, which gives
+\eqref{contrastbound}. Equality requires $d=1/\chi$, $M=\chi$,
+so $\alpha=\beta=b$. Theorem~\ref{main} then prescribes length
+ratio $\chi:1$ in $x$. Since travel time has element
+$\sqrt{\bar L\bar\rho}\sqrt w\,dx$, the two times agree.
+For example take $L=1$ and $\rho=1/\chi,\chi$ on intervals in
+this ratio. For any fixed $\chi>1$, taking $M=\chi^2d$ and $d\uparrow1$
+instead gives two-layer ratios tending to $-\infty$ by \eqref{bound}
+with equality. For two layers Lóczi and Ketcheson found the threshold
+$\mu>7$, writing $\mu=(\chi+\chi^{-1})/2$ for contrast \cite[p.~50]{LK}.
+Among all profiles at fixed $\chi$, a positive $r_2$ is possible
+exactly when $(\chi-1)^2>12\chi$, or $\chi>7+4\sqrt3$, since
+the bound in \eqref{contrastbound} is attained.
+\end{proof}
+
+\paragraph{A lower bound alone.}
+For $w\ge d$ with $0\le d<1$ the sharp multiplier is
+\[
+ H(d,\infty)=2-\frac1{1-d}-\frac{3+d}{5(1-d)^2}.
+\]
+Indeed let $M\to\infty$ in \eqref{bound}, taking also $d\downarrow0$
+for the unrestricted case. Each finite pair gives a strictly smaller
+multiplier for nonconstant profiles, and the continuous approximations
+in Theorem~\ref{main} approach each finite optimum.
+
+\paragraph{Spectral sum.}
+The equivalent inequality in \cite[p.~51]{LK} follows throughout the
+weakly dispersive range as well. For the positive periodic eigenvalues
+$\mu_n$ of the cell problem, counted with their multiplicities as zeros of two minus the transfer matrix trace, write
+$a=\sum_n(\bar L\bar\rho\,\mu_n)^{-1}$ and
+$S=\sum_n(\bar L\bar\rho\,\mu_n)^{-2}$.
+In the continuous case, Steps~3--4 of \cite[Proposition~13.4, p.~50]{LK}
+give $r_1=a-1/12$ and
+$r_2=1/360-a/6+2a^2-(a^2-S)/2$ by expanding the second elementary
+symmetric sum. Thus $5S+11a^2-a=10(r_2-\tfrac25r_1^2)\leq0$.
+More precisely the left side is at most
+$10(H(d,M)-2/5)(a-1/12)^2$ by \eqref{bound}.
+
+\paragraph{Spectral factor.}
+Lóczi and Ketcheson proved that the odd safeguard is unnecessary
+for $N\leq3$ \cite[Lemma~11.12, p.~40]{LK}. The extension to
+$N=4,5$ was conditional on Conjecture~11.14
+\cite[Remarks~4.6 and 11.13 and text after the conjecture, pp.~13, 40--41]{LK}.
+Theorem~\ref{main} supplies the premise. In $R(s)^{-1/2}$ the coefficients
+of $s$ and $s^2$ are $-r_1/2\geq0$ and $3r_1^2/8-r_2/2\geq7r_1^2/40$.
+Thus the truncation through degree $\lfloor N/2\rfloor$ is at least
+one on $s\geq0$ for $0\leq N\leq5$. The signs of the next two
+coefficients in Remark~11.13 remain undecided by this argument.
+
+
+\paragraph{First coefficient.}
+We give a direct proof of the sharp first-coefficient bound of
+Conca, San Martín, Smaranda and Vanninathan
+\cite[Proposition~2.1 and Theorems~3.1--3.2]{CS}.
+Their minimum is unchanged under relaxation
+\cite[\S5.2, Theorem (i), (iii), (iv) and discussion, pp.~9--10]{CS2011}.
+Take reciprocal conductivities $d,M$ and local fraction
+$\theta=(w-d)/(M-d)$ of the second phase. Its mean is
+$\gamma=(1-d)/(M-d)$, so the effective conductivity is $q=1$.
+The relaxed conductivity is $1/w$. The unit-density equation
+$-((1/w)U')'=\lambda U$ has the same Bloch branch as the string
+by exchange \cite[Remark~1.2, p.~4]{LK}. Indeed, take $U=u_x$ in
+$-u_{xx}=\lambda wu$. The flux $U'/w=-\lambda u$ gives the inverse
+for $\lambda\ne0$, and the branches agree at zero by continuity.
+Thus the fourth-order coefficient on a unit cell is $r_1$ and the
+published minimum gives
+\[
+ -r_1\le\frac{\gamma^2(1-\gamma)^2(M-d)^2}{12}
+       =\frac{1}{12(\alpha+\beta)^2}.
+\]
+Let $l=\min P$, $u=\max P$, $b=u-l$ and $k=\alpha+\beta$.
+For every continuous $f\ge0$ on $[l,u]$,
+$\langle f(P)\rangle\ge k\int_l^u f(t)\,dt$.
+Integrate $f(P)\ge\alpha f(P)\dot P$ from a minimum to a maximum,
+then $f(P)\ge-\beta f(P)\dot P$ back to the minimum over one period.
+Taking $f=1$ gives $kb\le1$. Taking $f(t)=(u-t)(t-l)$ gives
+\[
+ -r_1=\langle P^2\rangle\le -ul-kb^3/6
+ \le b^2/4-kb^3/6\le 1/(12k^2),
+\]
+since the cubic increases up to $1/k$.
+A single pair of layers in Theorem~\ref{main} gives a triangular wave
+of range $1/k$ centered at zero, attaining the bound.
+
+\paragraph{Periodic bathymetry.}
+The bound implies the stability condition of Ketcheson,
+Lóczi and Russo \cite[\S3.1, p.~12]{KLR}. Let $h$ be a positive
+$1$-periodic depth with $h,1/h$ bounded and take $L=1$,
+$\rho=w=h^{-1}/\overline{h^{-1}}$. Denote by $\mathcal J f$
+the mean-zero periodic primitive of $f-\bar f$.
+Then $\mathcal J w=-p$, $\mathcal J^2 w=-v$. The coefficients of
+\cite[(B.1a), (B.1c)--(B.1d), p.~26]{KLR} are therefore
+$\mu=A$, $\nu_1=C$ and $\nu_2=3B$. Hence
+\[
+ \nu_1+\nu_2=2A^2-r_2\ge (2-H(d,M))\mu^2\ge\tfrac85\mu^2
+\]
+whenever $d\le w\le M$ as in Theorem~\ref{main}.
+For depth that is not constant almost everywhere this gives $\nu_1+\nu_2>\mu^2$.
+The formulas following \cite[(B.2), p.~28]{KLR} give this strict inequality for two distinct depths of equal width.
+
+\clearpage
+\paragraph{Formal scope.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/a2bb2420d8bbe4f766598a2038ace2fb5753ac3d/D5/S3/Analysis/LocziPeriodicDispersion.lean}{\texttt{D5.S3.Analysis.LocziPeriodicDispersion.result}}
+proves $r_2\le(2/5)r_1^2$ with equality exactly for $w=1$ almost everywhere given \eqref{coeff},
+a locally integrable $w>0$ almost everywhere, a $1$-periodic mean-zero $v$
+with $v'=p$ everywhere, and $p(b)-p(a)=\int_a^b(1-w)$ for all $a,b$.
+It proves $A^2\le5B$ and uses weighted variance to obtain $C\ge A^2$. The changes of variable,
+coefficient derivation, mixed inequality \eqref{mixed}, sharp multipliers,
+extremizers and consequences are written proofs.
+
+\begin{thebibliography}{9}\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{LK} Lajos Lóczi and David I. Ketcheson,
+\emph{An arbitrary-order effective medium equation for the one-dimensional
+linear wave equation with periodic coefficients},
+\href{https://arxiv.org/abs/2612.25594v1}{arXiv:2612.25594v1} (2026).
+\bibitem{KS} V. A. Kofanov and K. D. Sydorovych,
+\emph{Strengthening the Comparison Theorem and Kolmogorov Inequality
+in the Asymmetric Case}, Researches in Mathematics 30(1) (2022),
+30--38. \href{https://doi.org/10.15421/242204}{doi:10.15421/242204}.
+\bibitem{K} V. A. Kofanov,
+\emph{Kolmogorov-type inequalities for functions with asymmetric
+restrictions on the highest derivative}, Researches in Mathematics
+32(2) (2024), 88--100.
+\href{https://doi.org/10.15421/242421}{doi:10.15421/242421}.
+\bibitem{CS} Carlos Conca, Jorge San Martín, Loredana Smaranda
+and Muthusamy Vanninathan, \emph{Optimal bounds on dispersion
+coefficient in one-dimensional periodic media}, Mathematical Models
+and Methods in Applied Sciences 19(9) (2009), 1743--1764.
+\href{https://doi.org/10.1142/S0218202509003930}{doi:10.1142/S0218202509003930}.
+\bibitem{CS2011} Carlos Conca, Jorge San Martín, Loredana Smaranda
+and Muthusamy Vanninathan, \emph{Higher Order Macro Coefficients in
+Periodic Homogenization}, Journal of Physics: Conference Series 319 (2011),
+012020. \href{https://doi.org/10.1088/1742-6596/319/1/012020}{doi:10.1088/1742-6596/319/1/012020}.
+\bibitem{KLR} David I. Ketcheson, Lajos Lóczi and Giovanni Russo,
+\emph{A multiscale model for weakly nonlinear shallow water waves over
+periodic bathymetry},
+\href{https://arxiv.org/abs/2311.02603v2}{arXiv:2311.02603v2} (2025).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
