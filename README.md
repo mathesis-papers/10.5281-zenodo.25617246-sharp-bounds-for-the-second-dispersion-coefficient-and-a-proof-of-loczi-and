@@ -5,13 +5,15 @@
 We prove Lóczi and Ketcheson's Conjecture 11.14 (arXiv:2612.25594v1, §11.4, p. 41) for positive periodic media with bounded coefficients and reciprocals by comparing monotone arcs of a potential with pairs of parabolas. The second acoustic dispersion coefficient is at most two fifths of the square of the first, with equality exactly when the impedance is constant almost everywhere. We find the sharp multiplier when the normalized string density lies almost everywhere between prescribed bounds d and M with 0 < d < 1 < M < ∞. At each impedance contrast greater than one, two layers of equal travel time maximize the ratio of the second coefficient to the square of the first.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25617247](https://doi.org/10.5281/zenodo.25617247)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25617246](https://doi.org/10.5281/zenodo.25617246)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [loczi-ketcheson-2026-periodic-dispersion-coefficient](https://mathesis-omega-research.apps.chrono-ai.fun/papers/loczi-ketcheson-2026-periodic-dispersion-coefficient?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp bounds for the second dispersion coefficient and a proof of Lóczi and Ketcheson's conjecture. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/loczi-ketcheson-2026-periodic-dispersion-coefficient?version=3
+Haobo Ma, Wenlin Zhang (2026). Sharp bounds for the second dispersion coefficient and a proof of Lóczi and Ketcheson's conjecture. Mathesis, version 3. https://doi.org/10.5281/zenodo.25617247
 
 ## Statement progress
 
